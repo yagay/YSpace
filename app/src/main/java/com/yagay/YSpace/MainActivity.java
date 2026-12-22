@@ -32,6 +32,10 @@ import java.util.List;
 import java.util.Locale;
 
 public final class MainActivity extends Activity {
+    @Override protected void attachBaseContext(android.content.Context base) {
+        super.attachBaseContext(com.yagay.common.sdk.plugin.YPluginRuntime.wrap(base));
+    }
+
     private LinearLayout list;
     private TextView status;
     private EditText search;
